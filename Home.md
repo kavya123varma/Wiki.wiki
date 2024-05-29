@@ -1,0 +1,2 @@
+Welcome to the Wiki wiki!
+Solar energy is constantly flowing away from the sun and throughout the solar system. Solar energy warms Earth, causes wind and weather, and sustains plant and animal life. The energy, heat, and light from the sun flow away in the form of electromagnetic radiation (EMR).
